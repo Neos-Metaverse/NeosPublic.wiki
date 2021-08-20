@@ -1,1 +1,1 @@
-Welcome to the NeosPublic wiki!
+Please see the [Neos Wiki](https://wiki.neos.com/) for wiki content
